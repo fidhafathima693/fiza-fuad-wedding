@@ -1,0 +1,169 @@
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Poppins:wght@300;400;500&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f9f4eb;
+    color:#4a3b2f;
+}
+
+/* ---------- COVER PAGE ---------- */
+
+.cover{
+    height:100vh;
+    background:linear-gradient(rgba(255,248,240,.75),rgba(255,248,240,.75)),
+    url("assets/images/cover-bg.jpg") center/cover no-repeat;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.cover-card{
+    background:rgba(255,255,255,.92);
+    padding:40px 30px;
+    border-radius:25px;
+    max-width:380px;
+    width:100%;
+    border:2px solid #d4af37;
+    box-shadow:0 15px 40px rgba(0,0,0,.15);
+}
+
+.cover-card h3{
+    color:#b8860b;
+    letter-spacing:4px;
+    margin-bottom:20px;
+}
+
+.cover-card h1{
+    font-family:'Cinzel',serif;
+    font-size:42px;
+    color:#8b6b28;
+    margin:10px 0;
+}
+
+.cover-card h2{
+    margin:15px 0;
+}
+
+.cover-card p{
+    margin:20px 0;
+    font-size:18px;
+}
+
+/* Button */
+
+button,
+.btn{
+
+    background:#c8a045;
+    color:white;
+    border:none;
+    padding:14px 28px;
+    border-radius:30px;
+    cursor:pointer;
+    font-size:16px;
+    transition:.3s;
+    text-decoration:none;
+    display:inline-block;
+}
+
+button:hover,
+.btn:hover{
+    background:#9d7b27;
+    transform:scale(1.05);
+}
+
+/* ---------- INVITATION ---------- */
+
+.invitation{
+    background:#fffdf8;
+    padding:70px 20px;
+}
+
+.container{
+    max-width:850px;
+    margin:auto;
+    text-align:center;
+}
+
+.arabic{
+    font-size:34px;
+    color:#8b6b28;
+    margin-bottom:25px;
+}
+
+.blessing{
+    font-style:italic;
+    margin-bottom:20px;
+}
+
+.container h1{
+    font-family:'Cinzel',serif;
+    color:#8b6b28;
+    margin:15px 0;
+}
+
+.container h2{
+    margin:20px 0;
+}
+
+.container p{
+    line-height:1.8;
+}
+
+.event-box{
+
+    margin-top:40px;
+    background:#f7efe2;
+    border-radius:20px;
+    padding:30px;
+    border:1px solid #d4af37;
+
+}
+
+.event-box h2{
+    color:#b8860b;
+}
+
+/* Music Button */
+
+#musicBtn{
+
+    position:fixed;
+    top:20px;
+    right:20px;
+    z-index:999;
+
+}
+
+/* Hidden Animation */
+
+.hidden{
+    display:none;
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+.cover-card h1{
+    font-size:32px;
+}
+
+.arabic{
+    font-size:24px;
+}
+
+}

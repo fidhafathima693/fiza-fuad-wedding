@@ -21,8 +21,8 @@ body{
 
 .cover{
     height:100vh;
-    background:linear-gradient(rgba(255,248,240,.75),rgba(255,248,240,.75)),
-    url("assets/images/cover-bg.jpg") center/cover no-repeat;
+     background: linear-gradient(rgba(255,248,240,.75),rgba(255,248,240,.75)),
+url("cover-bg.jpg") center/cover no-repeat;
     display:flex;
     justify-content:center;
     align-items:center;
